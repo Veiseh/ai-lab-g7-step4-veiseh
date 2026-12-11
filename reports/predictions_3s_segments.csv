@@ -1,0 +1,201 @@
+model_key,model_name,item_id,file_name,true_genre,predicted_genre,correct,confidence
+majority,Majority Class (ZeroR),blues.00002.wav#seg00,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg01,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg02,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg03,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg04,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg05,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg06,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg07,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg08,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),blues.00002.wav#seg09,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg00,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg01,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg02,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg03,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg04,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg05,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg06,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg07,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg08,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav#seg09,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg00,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg01,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg02,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg03,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg04,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg05,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg06,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg07,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg08,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav#seg09,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg00,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg01,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg02,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg03,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg04,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg05,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg06,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg07,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg08,rock.00003.wav,rock,hiphop,0,0.4
+majority,Majority Class (ZeroR),rock.00003.wav#seg09,rock.00003.wav,rock,hiphop,0,0.4
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg00,blues.00002.wav,blues,rock,0,0.4251
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg01,blues.00002.wav,blues,blues,1,0.6164
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg02,blues.00002.wav,blues,blues,1,0.5447
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg03,blues.00002.wav,blues,blues,1,0.6
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg04,blues.00002.wav,blues,blues,1,0.4429
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg05,blues.00002.wav,blues,rock,0,0.4337
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg06,blues.00002.wav,blues,blues,1,0.3785
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg07,blues.00002.wav,blues,blues,1,0.5753
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg08,blues.00002.wav,blues,blues,1,0.494
+nearest_centroid,Nearest Centroid,blues.00002.wav#seg09,blues.00002.wav,blues,blues,1,0.583
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg00,classical.00001.wav,classical,classical,1,0.8136
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg01,classical.00001.wav,classical,classical,1,0.6579
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg02,classical.00001.wav,classical,classical,1,0.715
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg03,classical.00001.wav,classical,classical,1,0.9384
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg04,classical.00001.wav,classical,classical,1,0.9201
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg05,classical.00001.wav,classical,classical,1,0.9394
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg06,classical.00001.wav,classical,classical,1,0.925
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg07,classical.00001.wav,classical,classical,1,0.9286
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg08,classical.00001.wav,classical,classical,1,0.9592
+nearest_centroid,Nearest Centroid,classical.00001.wav#seg09,classical.00001.wav,classical,classical,1,0.9384
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg00,hiphop.00005.wav,hiphop,hiphop,1,0.9278
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg01,hiphop.00005.wav,hiphop,hiphop,1,0.8562
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg02,hiphop.00005.wav,hiphop,hiphop,1,0.8296
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg03,hiphop.00005.wav,hiphop,hiphop,1,0.7406
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg04,hiphop.00005.wav,hiphop,hiphop,1,0.718
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg05,hiphop.00005.wav,hiphop,hiphop,1,0.7857
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg06,hiphop.00005.wav,hiphop,hiphop,1,0.8013
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg07,hiphop.00005.wav,hiphop,hiphop,1,0.892
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg08,hiphop.00005.wav,hiphop,hiphop,1,0.8426
+nearest_centroid,Nearest Centroid,hiphop.00005.wav#seg09,hiphop.00005.wav,hiphop,hiphop,1,0.8825
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg00,rock.00003.wav,rock,rock,1,0.4889
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg01,rock.00003.wav,rock,rock,1,0.533
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg02,rock.00003.wav,rock,rock,1,0.5462
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg03,rock.00003.wav,rock,rock,1,0.4882
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg04,rock.00003.wav,rock,rock,1,0.4879
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg05,rock.00003.wav,rock,rock,1,0.4769
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg06,rock.00003.wav,rock,rock,1,0.5903
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg07,rock.00003.wav,rock,rock,1,0.5378
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg08,rock.00003.wav,rock,rock,1,0.4884
+nearest_centroid,Nearest Centroid,rock.00003.wav#seg09,rock.00003.wav,rock,blues,0,0.5594
+knn_1,1-NN (Euclidean),blues.00002.wav#seg00,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg01,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg02,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg03,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg04,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg05,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg06,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg07,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg08,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),blues.00002.wav#seg09,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg00,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg01,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg02,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg03,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg04,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg05,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg06,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg07,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg08,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav#seg09,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg00,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg01,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg02,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg03,hiphop.00005.wav,hiphop,blues,0,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg04,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg05,hiphop.00005.wav,hiphop,blues,0,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg06,hiphop.00005.wav,hiphop,blues,0,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg07,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg08,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav#seg09,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg00,rock.00003.wav,rock,blues,0,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg01,rock.00003.wav,rock,rock,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg02,rock.00003.wav,rock,rock,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg03,rock.00003.wav,rock,hiphop,0,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg04,rock.00003.wav,rock,rock,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg05,rock.00003.wav,rock,rock,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg06,rock.00003.wav,rock,rock,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg07,rock.00003.wav,rock,blues,0,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg08,rock.00003.wav,rock,blues,0,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav#seg09,rock.00003.wav,rock,blues,0,1.0
+knn_5,5-NN (Euclidean),blues.00002.wav#seg00,blues.00002.wav,blues,blues,1,0.7955
+knn_5,5-NN (Euclidean),blues.00002.wav#seg01,blues.00002.wav,blues,blues,1,0.5979
+knn_5,5-NN (Euclidean),blues.00002.wav#seg02,blues.00002.wav,blues,blues,1,0.8296
+knn_5,5-NN (Euclidean),blues.00002.wav#seg03,blues.00002.wav,blues,blues,1,0.6193
+knn_5,5-NN (Euclidean),blues.00002.wav#seg04,blues.00002.wav,blues,blues,1,0.813
+knn_5,5-NN (Euclidean),blues.00002.wav#seg05,blues.00002.wav,blues,blues,1,1.0
+knn_5,5-NN (Euclidean),blues.00002.wav#seg06,blues.00002.wav,blues,blues,1,0.6203
+knn_5,5-NN (Euclidean),blues.00002.wav#seg07,blues.00002.wav,blues,blues,1,1.0
+knn_5,5-NN (Euclidean),blues.00002.wav#seg08,blues.00002.wav,blues,blues,1,0.8162
+knn_5,5-NN (Euclidean),blues.00002.wav#seg09,blues.00002.wav,blues,blues,1,0.8089
+knn_5,5-NN (Euclidean),classical.00001.wav#seg00,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg01,classical.00001.wav,classical,classical,1,0.8007
+knn_5,5-NN (Euclidean),classical.00001.wav#seg02,classical.00001.wav,classical,classical,1,0.7967
+knn_5,5-NN (Euclidean),classical.00001.wav#seg03,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg04,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg05,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg06,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg07,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg08,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),classical.00001.wav#seg09,classical.00001.wav,classical,classical,1,1.0
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg00,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg01,hiphop.00005.wav,hiphop,hiphop,1,0.8149
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg02,hiphop.00005.wav,hiphop,hiphop,1,0.6151
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg03,hiphop.00005.wav,hiphop,hiphop,1,0.5915
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg04,hiphop.00005.wav,hiphop,hiphop,1,0.5929
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg05,hiphop.00005.wav,hiphop,hiphop,1,0.5924
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg06,hiphop.00005.wav,hiphop,hiphop,1,0.598
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg07,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg08,hiphop.00005.wav,hiphop,hiphop,1,0.8036
+knn_5,5-NN (Euclidean),hiphop.00005.wav#seg09,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_5,5-NN (Euclidean),rock.00003.wav#seg00,rock.00003.wav,rock,rock,1,0.5872
+knn_5,5-NN (Euclidean),rock.00003.wav#seg01,rock.00003.wav,rock,rock,1,1.0
+knn_5,5-NN (Euclidean),rock.00003.wav#seg02,rock.00003.wav,rock,rock,1,0.6151
+knn_5,5-NN (Euclidean),rock.00003.wav#seg03,rock.00003.wav,rock,rock,1,0.405
+knn_5,5-NN (Euclidean),rock.00003.wav#seg04,rock.00003.wav,rock,rock,1,0.8123
+knn_5,5-NN (Euclidean),rock.00003.wav#seg05,rock.00003.wav,rock,rock,1,1.0
+knn_5,5-NN (Euclidean),rock.00003.wav#seg06,rock.00003.wav,rock,rock,1,1.0
+knn_5,5-NN (Euclidean),rock.00003.wav#seg07,rock.00003.wav,rock,blues,0,0.6292
+knn_5,5-NN (Euclidean),rock.00003.wav#seg08,rock.00003.wav,rock,blues,0,0.6233
+knn_5,5-NN (Euclidean),rock.00003.wav#seg09,rock.00003.wav,rock,blues,0,1.0
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg00,blues.00002.wav,blues,rock,0,0.875
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg01,blues.00002.wav,blues,blues,1,0.9998
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg02,blues.00002.wav,blues,blues,1,0.9999
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg03,blues.00002.wav,blues,blues,1,0.9998
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg04,blues.00002.wav,blues,blues,1,0.9326
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg05,blues.00002.wav,blues,blues,1,0.9042
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg06,blues.00002.wav,blues,blues,1,0.9998
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg07,blues.00002.wav,blues,blues,1,1.0
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg08,blues.00002.wav,blues,blues,1,0.9997
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav#seg09,blues.00002.wav,blues,blues,1,0.9999
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg00,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg01,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg02,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg03,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg04,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg05,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg06,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg07,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg08,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav#seg09,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg00,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg01,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg02,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg03,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg04,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg05,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg06,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg07,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg08,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav#seg09,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg00,rock.00003.wav,rock,rock,1,0.9996
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg01,rock.00003.wav,rock,rock,1,0.763
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg02,rock.00003.wav,rock,rock,1,0.8986
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg03,rock.00003.wav,rock,rock,1,0.9939
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg04,rock.00003.wav,rock,rock,1,0.99
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg05,rock.00003.wav,rock,rock,1,0.9746
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg06,rock.00003.wav,rock,rock,1,0.998
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg07,rock.00003.wav,rock,rock,1,0.9258
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg08,rock.00003.wav,rock,rock,1,0.942
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav#seg09,rock.00003.wav,rock,blues,0,0.9958

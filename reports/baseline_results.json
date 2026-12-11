@@ -1,0 +1,2412 @@
+{
+  "dataset": {
+    "name": "GTZAN Genre Collection (Group Subset)",
+    "total_tracks": 14,
+    "genres": [
+      "blues",
+      "classical",
+      "hiphop",
+      "jazz",
+      "rock"
+    ],
+    "genre_counts": {
+      "blues": 3,
+      "classical": 2,
+      "hiphop": 5,
+      "jazz": 1,
+      "rock": 3
+    },
+    "step2_train_tracks": 10,
+    "step2_test_tracks": 4,
+    "total_3s_segments": 140,
+    "train_3s_segments": 100,
+    "test_3s_segments": 40,
+    "basic_feature_count": 4,
+    "full_feature_count": 28
+  },
+  "primary_metric": "macro_f1",
+  "secondary_metrics": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "inference_ms_per_sample"
+  ],
+  "summary": {
+    "best_step2_split_model_key": "nearest_centroid",
+    "best_step2_split_macro_f1": 1.0,
+    "best_step2_split_accuracy": 1.0,
+    "best_loocv_model_key": "nearest_centroid",
+    "best_loocv_macro_f1": 0.6111,
+    "best_loocv_accuracy": 0.7143,
+    "best_3s_segment_model_key": "gaussian_nb",
+    "best_3s_segment_macro_f1": 0.95,
+    "best_3s_segment_accuracy": 0.95
+  },
+  "protocols": {
+    "step2_split_basic4": {
+      "description": "Step 2 official split (10 train / 4 test tracks) using 4 basic features",
+      "models": {
+        "majority": {
+          "accuracy": 0.25,
+          "macro_precision": 0.0625,
+          "macro_recall": 0.25,
+          "macro_f1": 0.1,
+          "correct": 1,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "model_name": "Majority Class (ZeroR)",
+          "fit_ms": 0.0618,
+          "inference_ms_per_sample": 0.0001
+        },
+        "nearest_centroid": {
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6667,
+          "correct": 3,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "model_name": "Nearest Centroid",
+          "fit_ms": 0.2603,
+          "inference_ms_per_sample": 0.0038
+        },
+        "knn_1": {
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6667,
+          "correct": 3,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "1-NN (Euclidean)",
+          "fit_ms": 0.0486,
+          "inference_ms_per_sample": 0.0174
+        },
+        "knn_3": {
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6667,
+          "correct": 3,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "3-NN (Euclidean)",
+          "fit_ms": 0.0433,
+          "inference_ms_per_sample": 0.0184
+        },
+        "gaussian_nb": {
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6667,
+          "correct": 3,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "Gaussian Naive Bayes",
+          "fit_ms": 0.2045,
+          "inference_ms_per_sample": 0.0094
+        }
+      }
+    },
+    "step2_split_full28": {
+      "description": "Step 2 official split (10 train / 4 test tracks) using 28 acoustic features",
+      "models": {
+        "majority": {
+          "accuracy": 0.25,
+          "macro_precision": 0.0625,
+          "macro_recall": 0.25,
+          "macro_f1": 0.1,
+          "correct": 1,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "model_name": "Majority Class (ZeroR)",
+          "fit_ms": 0.0166,
+          "inference_ms_per_sample": 0.0001
+        },
+        "nearest_centroid": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "Nearest Centroid",
+          "fit_ms": 0.1593,
+          "inference_ms_per_sample": 0.004
+        },
+        "knn_1": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "1-NN (Euclidean)",
+          "fit_ms": 0.0413,
+          "inference_ms_per_sample": 0.0179
+        },
+        "knn_3": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "3-NN (Euclidean)",
+          "fit_ms": 0.0403,
+          "inference_ms_per_sample": 0.0187
+        },
+        "gaussian_nb": {
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6667,
+          "correct": 3,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "model_name": "Gaussian Naive Bayes",
+          "fit_ms": 0.1879,
+          "inference_ms_per_sample": 0.0102
+        }
+      }
+    },
+    "loocv_14_tracks_full28": {
+      "description": "Leave-One-Out CV across all 14 tracks (5 genres, jazz is singleton)",
+      "models": {
+        "majority": {
+          "accuracy": 0.3571,
+          "macro_precision": 0.0714,
+          "macro_recall": 0.2,
+          "macro_f1": 0.1053,
+          "correct": 5,
+          "total": 14,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "jazz",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 0.3571,
+              "recall": 1.0,
+              "f1": 0.5263
+            },
+            "jazz": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ],
+          "model_name": "Majority Class (ZeroR)",
+          "total_cv_ms": 0.2777
+        },
+        "nearest_centroid": {
+          "accuracy": 0.7143,
+          "macro_precision": 0.6133,
+          "macro_recall": 0.6267,
+          "macro_f1": 0.6111,
+          "correct": 10,
+          "total": 14,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "jazz",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.4,
+              "recall": 0.6667,
+              "f1": 0.5
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889
+            },
+            "jazz": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.6667,
+              "recall": 0.6667,
+              "f1": 0.6667
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "model_name": "Nearest Centroid",
+          "total_cv_ms": 2.0518
+        },
+        "knn_1": {
+          "accuracy": 0.5714,
+          "macro_precision": 0.4767,
+          "macro_recall": 0.4933,
+          "macro_f1": 0.4838,
+          "correct": 8,
+          "total": 14,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "jazz",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.25,
+              "recall": 0.3333,
+              "f1": 0.2857
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 0.8,
+              "recall": 0.8,
+              "f1": 0.8
+            },
+            "jazz": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.3333,
+              "recall": 0.3333,
+              "f1": 0.3333
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "1-NN (Euclidean)",
+          "total_cv_ms": 1.5658
+        },
+        "knn_3": {
+          "accuracy": 0.6429,
+          "macro_precision": 0.55,
+          "macro_recall": 0.56,
+          "macro_f1": 0.5492,
+          "correct": 9,
+          "total": 14,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "jazz",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.25,
+              "recall": 0.3333,
+              "f1": 0.2857
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889
+            },
+            "jazz": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.6667,
+              "f1": 0.5714
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "model_name": "3-NN (Euclidean)",
+          "total_cv_ms": 1.5686
+        },
+        "gaussian_nb": {
+          "accuracy": 0.6429,
+          "macro_precision": 0.56,
+          "macro_recall": 0.56,
+          "macro_f1": 0.5543,
+          "correct": 9,
+          "total": 14,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "jazz",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.6667,
+              "f1": 0.5714
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 0.8,
+              "recall": 0.8,
+              "f1": 0.8
+            },
+            "jazz": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.3333,
+              "f1": 0.4
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "Gaussian Naive Bayes",
+          "total_cv_ms": 3.0375
+        }
+      }
+    },
+    "loocv_13_tracks_no_jazz_full28": {
+      "description": "Leave-One-Out CV across 13 multi-sample tracks (4 genres excluding singleton jazz)",
+      "models": {
+        "majority": {
+          "accuracy": 0.3846,
+          "macro_precision": 0.0962,
+          "macro_recall": 0.25,
+          "macro_f1": 0.1389,
+          "correct": 5,
+          "total": 13,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 0.3846,
+              "recall": 1.0,
+              "f1": 0.5556
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0
+            ]
+          ],
+          "model_name": "Majority Class (ZeroR)",
+          "total_cv_ms": 0.1978
+        },
+        "nearest_centroid": {
+          "accuracy": 0.7692,
+          "macro_precision": 0.7917,
+          "macro_recall": 0.7833,
+          "macro_f1": 0.7817,
+          "correct": 10,
+          "total": 13,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.6667,
+              "f1": 0.5714
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.6667,
+              "recall": 0.6667,
+              "f1": 0.6667
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              2
+            ]
+          ],
+          "model_name": "Nearest Centroid",
+          "total_cv_ms": 1.2551
+        },
+        "knn_1": {
+          "accuracy": 0.6923,
+          "macro_precision": 0.7083,
+          "macro_recall": 0.7,
+          "macro_f1": 0.6984,
+          "correct": 9,
+          "total": 13,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.3333,
+              "recall": 0.3333,
+              "f1": 0.3333
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.6667,
+              "f1": 0.5714
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              2
+            ]
+          ],
+          "model_name": "1-NN (Euclidean)",
+          "total_cv_ms": 1.0182
+        },
+        "knn_3": {
+          "accuracy": 0.7692,
+          "macro_precision": 0.775,
+          "macro_recall": 0.7833,
+          "macro_f1": 0.7597,
+          "correct": 10,
+          "total": 13,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.3333,
+              "f1": 0.4
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.75
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "model_name": "3-NN (Euclidean)",
+          "total_cv_ms": 0.9585
+        },
+        "gaussian_nb": {
+          "accuracy": 0.6923,
+          "macro_precision": 0.725,
+          "macro_recall": 0.7,
+          "macro_f1": 0.6972,
+          "correct": 9,
+          "total": 13,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 3,
+              "precision": 0.4,
+              "recall": 0.6667,
+              "f1": 0.5
+            },
+            "classical": {
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889
+            },
+            "rock": {
+              "support": 3,
+              "precision": 0.5,
+              "recall": 0.3333,
+              "f1": 0.4
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "Gaussian Naive Bayes",
+          "total_cv_ms": 2.0924
+        }
+      }
+    },
+    "segments_3s_40_test_full28": {
+      "description": "Leakage-free 3-second segment split (100 train / 40 test clips, grouped by Step 2 track split)",
+      "models": {
+        "majority": {
+          "accuracy": 0.25,
+          "macro_precision": 0.0625,
+          "macro_recall": 0.25,
+          "macro_f1": 0.1,
+          "correct": 10,
+          "total": 40,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 10,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 10,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "hiphop": {
+              "support": 10,
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4
+            },
+            "rock": {
+              "support": 10,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0
+            ]
+          ],
+          "model_name": "Majority Class (ZeroR)",
+          "fit_ms": 0.0161,
+          "inference_ms_per_sample": 0.0
+        },
+        "nearest_centroid": {
+          "accuracy": 0.925,
+          "macro_precision": 0.9268,
+          "macro_recall": 0.925,
+          "macro_f1": 0.9248,
+          "correct": 37,
+          "total": 40,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 10,
+              "precision": 0.8889,
+              "recall": 0.8,
+              "f1": 0.8421
+            },
+            "classical": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 10,
+              "precision": 0.8182,
+              "recall": 0.9,
+              "f1": 0.8571
+            }
+          },
+          "confusion_matrix": [
+            [
+              8,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              9
+            ]
+          ],
+          "model_name": "Nearest Centroid",
+          "fit_ms": 0.1167,
+          "inference_ms_per_sample": 0.0006
+        },
+        "knn_1": {
+          "accuracy": 0.8,
+          "macro_precision": 0.8658,
+          "macro_recall": 0.8,
+          "macro_f1": 0.7963,
+          "correct": 32,
+          "total": 40,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 10,
+              "precision": 0.5882,
+              "recall": 1.0,
+              "f1": 0.7407
+            },
+            "classical": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 10,
+              "precision": 0.875,
+              "recall": 0.7,
+              "f1": 0.7778
+            },
+            "rock": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            }
+          },
+          "confusion_matrix": [
+            [
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              7,
+              0
+            ],
+            [
+              4,
+              0,
+              1,
+              5
+            ]
+          ],
+          "model_name": "1-NN (Euclidean)",
+          "fit_ms": 0.0409,
+          "inference_ms_per_sample": 0.0287
+        },
+        "knn_5": {
+          "accuracy": 0.925,
+          "macro_precision": 0.9423,
+          "macro_recall": 0.925,
+          "macro_f1": 0.9233,
+          "correct": 37,
+          "total": 40,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 10,
+              "precision": 0.7692,
+              "recall": 1.0,
+              "f1": 0.8696
+            },
+            "classical": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1": 0.8235
+            }
+          },
+          "confusion_matrix": [
+            [
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              7
+            ]
+          ],
+          "model_name": "5-NN (Euclidean)",
+          "fit_ms": 0.0662,
+          "inference_ms_per_sample": 0.0292
+        },
+        "gaussian_nb": {
+          "accuracy": 0.95,
+          "macro_precision": 0.95,
+          "macro_recall": 0.95,
+          "macro_f1": 0.95,
+          "correct": 38,
+          "total": 40,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 10,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "classical": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 10,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            }
+          },
+          "confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              9
+            ]
+          ],
+          "model_name": "Gaussian Naive Bayes",
+          "fit_ms": 0.2225,
+          "inference_ms_per_sample": 0.0011
+        }
+      },
+      "track_majority_vote": {
+        "majority": {
+          "accuracy": 0.25,
+          "macro_precision": 0.0625,
+          "macro_recall": 0.25,
+          "macro_f1": 0.1,
+          "correct": 1,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4
+            },
+            "rock": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "model_name": "Majority Class (ZeroR)",
+          "track_votes": [
+            {
+              "file_name": "blues.00002.wav",
+              "true_genre": "blues",
+              "predicted_genre": "hiphop",
+              "correct": 0,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            },
+            {
+              "file_name": "classical.00001.wav",
+              "true_genre": "classical",
+              "predicted_genre": "hiphop",
+              "correct": 0,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            },
+            {
+              "file_name": "hiphop.00005.wav",
+              "true_genre": "hiphop",
+              "predicted_genre": "hiphop",
+              "correct": 1,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            },
+            {
+              "file_name": "rock.00003.wav",
+              "true_genre": "rock",
+              "predicted_genre": "hiphop",
+              "correct": 0,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            }
+          ]
+        },
+        "nearest_centroid": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "Nearest Centroid",
+          "track_votes": [
+            {
+              "file_name": "blues.00002.wav",
+              "true_genre": "blues",
+              "predicted_genre": "blues",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 8,
+                "rock": 2
+              }
+            },
+            {
+              "file_name": "classical.00001.wav",
+              "true_genre": "classical",
+              "predicted_genre": "classical",
+              "correct": 1,
+              "segment_votes": {
+                "classical": 10
+              }
+            },
+            {
+              "file_name": "hiphop.00005.wav",
+              "true_genre": "hiphop",
+              "predicted_genre": "hiphop",
+              "correct": 1,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            },
+            {
+              "file_name": "rock.00003.wav",
+              "true_genre": "rock",
+              "predicted_genre": "rock",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 1,
+                "rock": 9
+              }
+            }
+          ]
+        },
+        "knn_1": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "1-NN (Euclidean)",
+          "track_votes": [
+            {
+              "file_name": "blues.00002.wav",
+              "true_genre": "blues",
+              "predicted_genre": "blues",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 10
+              }
+            },
+            {
+              "file_name": "classical.00001.wav",
+              "true_genre": "classical",
+              "predicted_genre": "classical",
+              "correct": 1,
+              "segment_votes": {
+                "classical": 10
+              }
+            },
+            {
+              "file_name": "hiphop.00005.wav",
+              "true_genre": "hiphop",
+              "predicted_genre": "hiphop",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 3,
+                "hiphop": 7
+              }
+            },
+            {
+              "file_name": "rock.00003.wav",
+              "true_genre": "rock",
+              "predicted_genre": "rock",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 4,
+                "hiphop": 1,
+                "rock": 5
+              }
+            }
+          ]
+        },
+        "knn_5": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "5-NN (Euclidean)",
+          "track_votes": [
+            {
+              "file_name": "blues.00002.wav",
+              "true_genre": "blues",
+              "predicted_genre": "blues",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 10
+              }
+            },
+            {
+              "file_name": "classical.00001.wav",
+              "true_genre": "classical",
+              "predicted_genre": "classical",
+              "correct": 1,
+              "segment_votes": {
+                "classical": 10
+              }
+            },
+            {
+              "file_name": "hiphop.00005.wav",
+              "true_genre": "hiphop",
+              "predicted_genre": "hiphop",
+              "correct": 1,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            },
+            {
+              "file_name": "rock.00003.wav",
+              "true_genre": "rock",
+              "predicted_genre": "rock",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 3,
+                "rock": 7
+              }
+            }
+          ]
+        },
+        "gaussian_nb": {
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "correct": 4,
+          "total": 4,
+          "labels": [
+            "blues",
+            "classical",
+            "hiphop",
+            "rock"
+          ],
+          "per_class": {
+            "blues": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "classical": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "hiphop": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "rock": {
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "model_name": "Gaussian Naive Bayes",
+          "track_votes": [
+            {
+              "file_name": "blues.00002.wav",
+              "true_genre": "blues",
+              "predicted_genre": "blues",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 9,
+                "rock": 1
+              }
+            },
+            {
+              "file_name": "classical.00001.wav",
+              "true_genre": "classical",
+              "predicted_genre": "classical",
+              "correct": 1,
+              "segment_votes": {
+                "classical": 10
+              }
+            },
+            {
+              "file_name": "hiphop.00005.wav",
+              "true_genre": "hiphop",
+              "predicted_genre": "hiphop",
+              "correct": 1,
+              "segment_votes": {
+                "hiphop": 10
+              }
+            },
+            {
+              "file_name": "rock.00003.wav",
+              "true_genre": "rock",
+              "predicted_genre": "rock",
+              "correct": 1,
+              "segment_votes": {
+                "blues": 1,
+                "rock": 9
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

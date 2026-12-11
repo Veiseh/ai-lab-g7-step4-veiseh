@@ -1,0 +1,21 @@
+model_key,model_name,item_id,file_name,true_genre,predicted_genre,correct,confidence
+majority,Majority Class (ZeroR),blues.00002.wav,blues.00002.wav,blues,hiphop,0,0.4
+majority,Majority Class (ZeroR),classical.00001.wav,classical.00001.wav,classical,hiphop,0,0.4
+majority,Majority Class (ZeroR),hiphop.00005.wav,hiphop.00005.wav,hiphop,hiphop,1,0.4
+majority,Majority Class (ZeroR),rock.00003.wav,rock.00003.wav,rock,hiphop,0,0.4
+nearest_centroid,Nearest Centroid,blues.00002.wav,blues.00002.wav,blues,blues,1,0.6146
+nearest_centroid,Nearest Centroid,classical.00001.wav,classical.00001.wav,classical,classical,1,0.9837
+nearest_centroid,Nearest Centroid,hiphop.00005.wav,hiphop.00005.wav,hiphop,hiphop,1,0.8302
+nearest_centroid,Nearest Centroid,rock.00003.wav,rock.00003.wav,rock,rock,1,0.5529
+knn_1,1-NN (Euclidean),blues.00002.wav,blues.00002.wav,blues,blues,1,1.0
+knn_1,1-NN (Euclidean),classical.00001.wav,classical.00001.wav,classical,classical,1,1.0
+knn_1,1-NN (Euclidean),hiphop.00005.wav,hiphop.00005.wav,hiphop,hiphop,1,1.0
+knn_1,1-NN (Euclidean),rock.00003.wav,rock.00003.wav,rock,rock,1,1.0
+knn_3,3-NN (Euclidean),blues.00002.wav,blues.00002.wav,blues,blues,1,0.4054
+knn_3,3-NN (Euclidean),classical.00001.wav,classical.00001.wav,classical,classical,1,0.582
+knn_3,3-NN (Euclidean),hiphop.00005.wav,hiphop.00005.wav,hiphop,hiphop,1,0.6863
+knn_3,3-NN (Euclidean),rock.00003.wav,rock.00003.wav,rock,rock,1,0.676
+gaussian_nb,Gaussian Naive Bayes,blues.00002.wav,blues.00002.wav,blues,blues,1,0.994
+gaussian_nb,Gaussian Naive Bayes,classical.00001.wav,classical.00001.wav,classical,classical,1,1.0
+gaussian_nb,Gaussian Naive Bayes,hiphop.00005.wav,hiphop.00005.wav,hiphop,hiphop,1,1.0
+gaussian_nb,Gaussian Naive Bayes,rock.00003.wav,rock.00003.wav,rock,blues,0,0.9997
